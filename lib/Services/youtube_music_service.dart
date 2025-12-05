@@ -18,7 +18,7 @@ class YoutubeTrack {
 /// Service pour interroger l'API YouTube Data v3 (catégorie Music).
 class YoutubeMusicService {
   // TODO: remplace par ta vraie clé API YouTube Data v3
-  static const String _apiKey = 'AIzaSyBH-bYXa4Dcc0X8DAibmf5_hw1H23mYYHQ';
+  static const String _apiKey = '';
   static const String _baseUrl = 'https://www.googleapis.com/youtube/v3';
 
   /// Récupère les vidéos les plus populaires dans la catégorie Musique.
